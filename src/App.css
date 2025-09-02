@@ -1,38 +1,59 @@
-.App {
-  text-align: center;
-}
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+ .container{
+    font-size: 2em;
+    font-family: sans-serif;
+    text-align: center;
+    padding: 5px;
+    margin-top:100px;
+ }
+button{
+    font-size: 1.7rem;
+    font-weight: bold;
+    padding: 5px 10px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color o.5 ease;
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.Add-button{
+    background-color: rgb(2, 105, 2);
 }
-
-.App-link {
-  color: #61dafb;
+.Add-button:hover{
+    background-color: rgb(4, 209, 4);
 }
+.Delete-button{
+    background-color: rgb(157, 3, 5);
+}
+.Delete-button:hover{
+    background-color: rgb(248, 4, 4);
+}
+input[type="text"]{
+    font-size: 1.6rem;
+    padding:5px;
+    border: 2px solid rgba(0, 0, 0, 0.133);
+    border-radius: 5px;
+    color: rgba(0, 0, 0, 0.589);
+}
+ol{ padding: 0px;}
+    
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+li{
+    font-size: 1em;
+    font-weight: bold;
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 3px solid rgba(0, 0, 0, 0.202);
+    border-radius: 5px;
+    align-items: center;
+}
+.Delete-button{
+    margin-right: 15px;
+    padding: 4px 8px;
+    font-size: 1.4rem;
+}
+.text{
+    flex-grow: 1;
 }
